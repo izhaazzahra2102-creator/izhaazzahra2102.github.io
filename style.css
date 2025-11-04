@@ -1,0 +1,174 @@
+/* Gaya Dasar */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Kontainer Chat */
+.chat-container {
+  width: 100%;
+  max-width: 450px;
+  height: 80vh;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+  background-color: #4CAF50;
+  /* Warna modern */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+/* Perubahan warna header untuk Premium */
+.premium-header {
+  background-color: #00897B !important;
+  /* Hijau Teal yang lebih mewah */
+}
+
+/* Status Pengguna dan Tombol */
+.chat-header p {
+  margin: 5px 0 0;
+  font-size: 0.9em;
+  font-weight: 400;
+}
+
+.status-basic {
+  color: #FFEB3B;
+}
+
+.status-premium {
+  color: #00FF00;
+  font-weight: 700;
+}
+
+#upgrade-button {
+  background-color: #FF9800;
+  /* Oranye */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#upgrade-button:hover {
+  background-color: #F57C00;
+}
+
+/* Kotak Pembayaran (Baru) */
+.payment-box {
+  background-color: #E3F2FD;
+  padding: 15px;
+  margin: 10px 20px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #90CAF9;
+}
+
+.dana-number-display {
+  font-size: 1.2em;
+  color: #1976D2;
+  margin: 10px 0;
+}
+
+.payment-box button {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Fitur Terkunci */
+.feature-lock {
+  background-color: #FFF3E0;
+  color: #E65100;
+  padding: 10px;
+  margin: 10px 20px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px dashed #FFB74D;
+  font-style: italic;
+}
+
+/* Pesan Chat dan Input (Gaya yang sama seperti sebelumnya) */
+.chat-box {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+}
+
+.message {
+  padding: 10px 15px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.user-message {
+  background-color: #DCF8C6;
+  margin-left: auto;
+  text-align: right;
+}
+
+.ai-message {
+  background-color: #EAEAEA;
+  margin-right: auto;
+  text-align: left;
+}
+
+.chat-input {
+  display: flex;
+  padding: 15px;
+  border-top: 1px solid #ddd;
+  background-color: #fff;
+}
+
+#user-input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+#send-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+#send-button:hover {
+  background-color: #45a049;
+}
+
+/* Utility Class */
+.hidden {
+  display: none !important;
+}
